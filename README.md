@@ -12,6 +12,8 @@ Check the ZIP with `shasum -a 256 -c SHA256SUMS` from the folder containing both
 
 A native utility for Apple Silicon Macs running macOS 14 or later. It scans the startup disk, shows large and old files, and lets you move selected personal files to Trash.
 
+![Storage overview before scanning](docs/preview.png)
+
 ### Use the app
 
 Open `Disk Space.app`, then choose **Scan Disk** or press **⌘R**. The overview shows what the app could read under the current macOS permissions. In **Files**, switch between large and old files, sort the list, and review your selection before moving anything to Trash. Emptying Trash is a separate step in Finder. Use **⌘,** for settings or **⌘.** to stop a scan.
